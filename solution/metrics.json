@@ -1,0 +1,8 @@
+{
+  "top_to_door2_med": 126.8141,
+  "top_train_pairs": 3835,
+  "top_val_pairs": 1034,
+  "bottom_to_door2_med": 139.2385,
+  "bottom_train_pairs": 3369,
+  "bottom_val_pairs": 970
+}
